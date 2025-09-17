@@ -1,0 +1,197 @@
+[
+  {
+    "id": 1,
+    "title": "Pickle Rick's Pickle Brine",
+    "mealType": "Snack",
+    "serves": 2,
+    "difficulty": "Beginner",
+    "image": "https://rickandmortyapi.com/api/character/avatar/265.jpeg",
+    "ingredients": [
+      { "name": "Cucumbers", "amount": "4" },
+      { "name": "Vinegar", "amount": "2 cups" },
+      { "name": "Salt", "amount": "2 tbsp" },
+      { "name": "Garlic", "amount": "2 cloves" },
+      { "name": "Dill", "amount": "1 bunch" }
+    ],
+    "steps": [
+      "Slice cucumbers.",
+      "Mix vinegar, salt, garlic, and dill in a jar.",
+      "Add cucumbers and let sit overnight.",
+      "Enjoy your transformation!"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Portal Pancakes",
+    "mealType": "Breakfast",
+    "serves": 4,
+    "difficulty": "Beginner",
+  "image": "/portal-pancake.png",
+    "ingredients": [
+      { "name": "Flour", "amount": "2 cups" },
+      { "name": "Milk", "amount": "1.5 cups" },
+      { "name": "Eggs", "amount": "2" },
+      { "name": "Sugar", "amount": "2 tbsp" },
+      { "name": "Baking Powder", "amount": "2 tsp" }
+    ],
+    "steps": [
+      "Mix all ingredients.",
+      "Pour batter onto hot griddle.",
+      "Flip when bubbles form.",
+      "Serve with syrup and a portal gun!"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Szechuan Sauce Stir Fry",
+    "mealType": "Supper",
+    "serves": 3,
+    "difficulty": "Intermediate",
+    "image": "https://rickandmortyapi.com/api/character/avatar/8.jpeg",
+    "ingredients": [
+      { "name": "Chicken Breast", "amount": "2" },
+      { "name": "Mixed Veggies", "amount": "2 cups" },
+      { "name": "Szechuan Sauce", "amount": "1/2 cup" },
+      { "name": "Rice", "amount": "2 cups cooked" }
+    ],
+    "steps": [
+      "Cook chicken and veggies in a pan.",
+      "Add Szechuan sauce and stir well.",
+      "Serve over rice and reminisce about 1998."
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Plumbus Pie",
+    "mealType": "Snack",
+    "serves": 6,
+    "difficulty": "Advanced",
+    "image": "https://rickandmortyapi.com/api/character/avatar/82.jpeg",
+    "ingredients": [
+      { "name": "Pie Crust", "amount": "1" },
+      { "name": "Mixed Berries", "amount": "2 cups" },
+      { "name": "Sugar", "amount": "1/2 cup" },
+      { "name": "Plumbus Extract", "amount": "1 tsp" }
+    ],
+    "steps": [
+      "Mix berries, sugar, and plumbus extract.",
+      "Fill pie crust and bake at 350°F for 40 min.",
+      "Let cool and serve with a fleeb."
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Schmeckle Smoothie",
+    "mealType": "Snack",
+    "serves": 2,
+    "difficulty": "Beginner",
+    "image": "https://rickandmortyapi.com/api/character/avatar/242.jpeg",
+    "ingredients": [
+      { "name": "Banana", "amount": "1" },
+      { "name": "Blueberries", "amount": "1/2 cup" },
+      { "name": "Yogurt", "amount": "1 cup" },
+      { "name": "Honey", "amount": "1 tbsp" }
+    ],
+    "steps": [
+      "Blend all ingredients until smooth.",
+      "Pour into glasses and enjoy intergalactic refreshment."
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Morty's Mega Meatloaf",
+    "mealType": "Supper",
+    "serves": 5,
+    "difficulty": "Intermediate",
+    "image": "https://rickandmortyapi.com/api/character/avatar/2.jpeg",
+    "ingredients": [
+      { "name": "Ground Beef", "amount": "1 lb" },
+      { "name": "Breadcrumbs", "amount": "1 cup" },
+      { "name": "Egg", "amount": "1" },
+      { "name": "Ketchup", "amount": "1/4 cup" },
+      { "name": "Onion", "amount": "1/2 chopped" }
+    ],
+    "steps": [
+      "Mix all ingredients and shape into loaf.",
+      "Bake at 375°F for 50 min.",
+      "Let cool and slice."
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Birdperson's Breakfast Burrito",
+    "mealType": "Breakfast",
+    "serves": 2,
+    "difficulty": "Beginner",
+    "image": "https://rickandmortyapi.com/api/character/avatar/47.jpeg",
+    "ingredients": [
+      { "name": "Tortillas", "amount": "2" },
+      { "name": "Eggs", "amount": "3" },
+      { "name": "Cheese", "amount": "1/2 cup" },
+      { "name": "Salsa", "amount": "1/4 cup" }
+    ],
+    "steps": [
+      "Scramble eggs and fill tortillas with eggs, cheese, and salsa.",
+      "Roll up and serve with a side of wisdom."
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Gazorpazorpfield Lasagna",
+    "mealType": "Supper",
+    "serves": 8,
+    "difficulty": "Advanced",
+    "image": "https://rickandmortyapi.com/api/character/avatar/104.jpeg",
+    "ingredients": [
+      { "name": "Lasagna Noodles", "amount": "12" },
+      { "name": "Ricotta Cheese", "amount": "2 cups" },
+      { "name": "Ground Sausage", "amount": "1 lb" },
+      { "name": "Tomato Sauce", "amount": "2 cups" },
+      { "name": "Mozzarella", "amount": "2 cups" }
+    ],
+    "steps": [
+      "Layer noodles, cheese, sausage, and sauce in a pan.",
+      "Bake at 375°F for 45 min.",
+      "Let cool and serve with sarcasm."
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Squanchy's Squanchy Salsa",
+    "mealType": "Snack",
+    "serves": 4,
+    "difficulty": "Beginner",
+    "image": "https://rickandmortyapi.com/api/character/avatar/157.jpeg",
+    "ingredients": [
+      { "name": "Tomatoes", "amount": "3" },
+      { "name": "Onion", "amount": "1/2" },
+      { "name": "Cilantro", "amount": "1/4 cup" },
+      { "name": "Lime", "amount": "1" },
+      { "name": "Salt", "amount": "1 tsp" }
+    ],
+    "steps": [
+      "Chop all ingredients and mix in a bowl.",
+      "Squanch it up and serve with chips."
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Unity's Universal Salad",
+    "mealType": "Lunch",
+    "serves": 3,
+    "difficulty": "Intermediate",
+    "image": "https://rickandmortyapi.com/api/character/avatar/216.jpeg",
+    "ingredients": [
+      { "name": "Lettuce", "amount": "1 head" },
+      { "name": "Cherry Tomatoes", "amount": "1 cup" },
+      { "name": "Feta Cheese", "amount": "1/2 cup" },
+      { "name": "Olives", "amount": "1/4 cup" },
+      { "name": "Unity Vinaigrette", "amount": "1/4 cup" }
+    ],
+    "steps": [
+      "Chop lettuce and tomatoes.",
+      "Mix all ingredients in a bowl.",
+      "Toss with Unity vinaigrette and serve."
+    ]
+  }
+]
